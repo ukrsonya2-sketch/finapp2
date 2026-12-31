@@ -1,7 +1,7 @@
 from datetime import date, datetime
 import streamlit as st
 
-st.set_page_config(page_title="finapp2", page_icon="⚖️", layout="centered")
+st.set_page_config(page_title="소상공인 살리는 신용교육앱", page_icon="⚖️", layout="centered")
 
 
 def parse_ymd(raw: str):
@@ -41,7 +41,7 @@ PARTY_MAP = {
     "압류": "채무자",
 }
 
-st.title("finapp2 절차 안내")
+st.title("소상공인 살리는 신용교육앱")
 
 if "reset_seq" not in st.session_state:
     st.session_state.reset_seq = 0
