@@ -1,2 +1,1 @@
-# -
-코그 (KOREAGLOBAL)
+# finapp2
